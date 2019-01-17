@@ -14,10 +14,20 @@
 * Model Validation
 
 ### SageMaker Built-in Algorithms
-*
+* Common Information
+* Linear Models
+* K-Means Algorithms
+* K-Nearest Neighbors
+* Neural Topic Model
+* Image Classification
+* Random Cut Forest
+* BlazingText
+* XGBoost Algorithm
 
 ### Using Custom Algorithms
-* 
+* Custom Interface Code
+* Create Algorithm & Model Package Resource
+* Use Algorithm & Model Package Resource
 
 ### Model Training & Tuning
 * Monitor & Analyze Training jobs
@@ -45,5 +55,12 @@
 * Logging in SageMaker API Calls with AWS CloudTrail
 
 ### Ground Truth using SageMaker
-* 
+* Data Labeling
+* Input & Output data to Ground Truth
+* Workforce for labeling - public,private,vendor
+
+### Using SageMaker SDK
+* Understanding boto3
+* Actions - Common APIs
+* DataType
 
